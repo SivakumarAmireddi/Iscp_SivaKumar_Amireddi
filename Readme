@@ -1,0 +1,40 @@
+# 🔐 PII Detector & Redactor — Project Guardian 2.0
+
+This project detects and redacts Personally Identifiable Information (PII) from a dataset to prevent data leakage in real-time systems. Developed as part of the "Echo of a Breach" security challenge for Flixkart.
+
+---
+
+## ✅ Features
+
+- Detects **standalone PII** (Phone, Aadhar, Passport, UPI)
+- Detects **combinatorial PII** (e.g. Name + Email, Address + IP, etc.)
+- Masks or redacts PII in JSON fields
+- Outputs a clean CSV with:
+  - `record_id`
+  - `redacted_data_json`
+  - `is_pii` (True/False)
+
+---
+
+## 📂 Files
+
+- `Sivakumar_amireddi.py`: Main Python script
+- `redacted_output_sivakumar_amireddi.csv`: Output file generated after processing
+- `iscp_pii_dataset_-_Sheet1.csv`: Sample input dataset
+
+---
+
+## 🛠️ Requirements
+
+- Python 3.6+
+- No external libraries required (uses built-in `csv`, `json`, `re`)
+
+---
+
+## 🚀 How to Run
+
+1. Place your input file (`iscp_pii_dataset_-_Sheet1.csv`) in the same directory.
+2. Run the script:
+
+```bash
+python Sivakumar_amireddi.py iscp_pii_dataset_-_Sheet1.csv
